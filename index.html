@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <title>Sentencias en js</title>
+    </head>
+    <body>
+       <p>Como declarar arrays</p>
+       <h4 id="declarar_a_arraays"></h4>
+
+       <p>Accediendo a la segunda fruta</p>
+       <h4 id="acceder_a_la_segunda_fruta"></h4>
+
+       <p>Accediendo a la tercera fruta</p>
+       <h4 id="acceder_a_la_tercera_fruta"></h4>
+
+
+       <script>
+            var frutas =["cameranzana","speakeruva","tvgranada"];
+            console.log(frutas);
+            document.getElementById("declarar_a_arraays").innerHTML=frutas;
+
+            var segundafruta = frutas[1];
+            console.log(segundafruta);
+            document.getElementById("acceder_a_la_segunda_fruta").innerHTML=segundafruta;
+
+            var tercerfruta = frutas[2];
+            console.log(tercerfruta);
+            document.getElementById("acceder_a_la_tercera_fruta").innerHTML=tercerfruta;
+       </script> 
+    </body>
+</html>
